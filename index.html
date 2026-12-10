@@ -3,738 +3,444 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammad Murtaza — Software Engineer / AI Engineer</title>
-    <meta name="description" content="Muhammad Murtaza — Software Engineer and AI Engineer based in Lahore, Pakistan. GIKI CS 2026. Builds LLM products end to end: LangGraph agents, RAG pipelines, and vision+NLP stacks behind FastAPI and Spring Boot.">
-    <meta name="theme-color" content="#08080c">
-    <link rel="icon" href="./favicon.ico" type="image/x-icon">
+    <title>Muhammad Murtaza | Software and ML Engineer</title>
+    <meta name="description" content="Muhammad Murtaza, software and machine learning engineer. GIKI Computer Science graduate building speech, vision and LLM systems, from smart-glasses translation to healthcare AI.">
+    <meta name="theme-color" content="#0b0d10">
+    <link rel="canonical" href="https://murtazakhan7.github.io/Portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Muhammad Murtaza | Software and ML Engineer">
+    <meta property="og:description" content="GIKI Computer Science graduate building speech, vision and LLM systems, from smart-glasses translation to healthcare AI.">
+    <meta property="og:url" content="https://murtazakhan7.github.io/Portfolio/">
+    <meta property="og:image" content="https://murtazakhan7.github.io/Portfolio/my.png">
+    <meta property="og:image:alt" content="Portrait of Muhammad Murtaza">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="./favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='34' font-weight='700' text-anchor='middle' fill='%235eead4'%3EM%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
     <script defer src="script.js"></script>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- ── SVG icon sprite ── -->
-<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></symbol>
-    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.13 3.37 2 2 0 0 1 3.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5"/></symbol>
-    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
-    <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
-    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
-    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></symbol>
-    <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
-    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
-    <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
-</svg>
-
-<!-- ── Navigation ── -->
-<nav class="nav" id="nav">
-    <div class="nav-inner">
-        <a href="#home" class="nav-logo">murtaza<span class="logo-dot">.</span></a>
-        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Toggle menu" aria-expanded="false">
+<header class="nav" id="nav">
+    <div class="wrap nav-inner">
+        <a href="#top" class="logo">murtaza<span>.</span></a>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
             <span></span><span></span><span></span>
+        </button>
+        <nav aria-label="Primary">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="./CV_Peshawar.pdf" class="btn btn-sm" target="_blank" rel="noopener">CV (PDF)</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" id="top">
+    <div class="wrap">
+        <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Open to ML and software engineering roles, and graduate study</p>
+        <h1 class="reveal">Muhammad Murtaza</h1>
+        <p class="hero-role reveal">Associate Software Engineer at Crowdception Inc. Building speech, vision and LLM systems.</p>
+        <p class="hero-bio reveal">
+            Computer Science graduate from GIKI who builds and deploys machine learning systems end to end:
+            OCR and computer vision pipelines, NLP and retrieval-augmented LLM applications, and real-time
+            speech translation, delivered through APIs, web and mobile apps.
+        </p>
+        <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">View projects</a>
+            <a href="./CV_Peshawar.pdf" class="btn" target="_blank" rel="noopener">Download CV</a>
+            <a href="https://github.com/murtazakhan7" class="btn" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/muhammad-murtaza-6444792a9" class="btn" target="_blank" rel="noopener">LinkedIn</a>
         </div>
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-            <li><a href="./resume.pdf" target="_blank" rel="noopener" class="nav-cta">
-                <svg class="ico"><use href="#i-download"/></svg> Résumé
-            </a></li>
-            <li><a href="https://github.com/murtazakhan7" target="_blank" rel="noopener" class="nav-link nav-icon" aria-label="GitHub profile">
-                <svg class="ico"><use href="#i-github"/></svg>
-            </a></li>
+        <ul class="stats reveal" aria-label="Highlights">
+            <li><strong>3.54</strong><span>CGPA out of 4.0, 7th of 41 in CS</span></li>
+            <li><strong>5</strong><span>semesters on the Dean's Honor Roll</span></li>
+            <li><strong>0.80</strong><span>mAP50, HealthAtlas YOLO11 detector</span></li>
+            <li><strong>7.5</strong><span>IELTS Academic overall</span></li>
         </ul>
     </div>
-</nav>
-
-<!-- ── Hero ── -->
-<section id="home" class="hero">
-    <div class="hero-bg" aria-hidden="true">
-        <div class="hero-grid"></div>
-        <div class="orb orb-a"></div>
-        <div class="orb orb-b"></div>
-    </div>
-
-    <div class="hero-inner">
-        <div class="hero-eyebrow" data-reveal>
-            <span class="status-dot"></span>
-            <span>Open to AI &amp; Software Engineering roles</span>
-        </div>
-
-        <h1 class="hero-name" data-reveal>Muhammad<br>Murtaza</h1>
-
-        <p class="hero-titles" data-reveal>
-            <span class="title-word">Software Engineer</span>
-            <span class="title-sep">/</span>
-            <span class="title-word title-word--accent">AI Engineer</span>
-        </p>
-
-        <p class="hero-bio" data-reveal>
-            CS graduate from GIKI (2026), based in Lahore. I build LLM-powered products end to end —
-            LangGraph agents, RAG pipelines, and multi-stage vision + NLP stacks — served through
-            FastAPI and Spring&nbsp;Boot backends.
-        </p>
-
-        <div class="hero-actions" data-reveal>
-            <a href="./resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">
-                <svg class="ico"><use href="#i-download"/></svg> Resume
-            </a>
-            <a href="https://github.com/murtazakhan7" target="_blank" rel="noopener" class="btn btn-ghost">
-                <svg class="ico"><use href="#i-github"/></svg> GitHub
-            </a>
-            <a href="https://linkedin.com/in/muhammad-murtaza-6444792a9" target="_blank" rel="noopener" class="btn btn-ghost">
-                <svg class="ico"><use href="#i-linkedin"/></svg> LinkedIn
-            </a>
-            <a href="mailto:murtazamuhammad508@gmail.com" class="btn btn-ghost">
-                <svg class="ico"><use href="#i-mail"/></svg> Email
-            </a>
-        </div>
-
-        <div class="hero-meta" data-reveal>
-            <span class="meta-pill">
-                <svg class="ico"><use href="#i-pin"/></svg> Lahore, Pakistan
-            </span>
-            <span class="meta-pill">
-                <svg class="ico"><use href="#i-briefcase"/></svg> Product Experience Analyst · US Mobile
-            </span>
-            <span class="meta-pill">
-                <svg class="ico"><use href="#i-cap"/></svg> GIKI 2026 · CGPA 3.54 / 4.0
-            </span>
-            <span class="meta-pill">
-                <svg class="ico"><use href="#i-star"/></svg> Dean's Honor Roll
-            </span>
-        </div>
-    </div>
-
-    <a href="#about" class="scroll-cue" aria-label="Scroll to About">
-        <svg class="ico ico-lg"><use href="#i-chev"/></svg>
-    </a>
 </section>
 
-<!-- ── About ── -->
-<section id="about" class="section about-section">
-    <div class="container">
-        <p class="section-label" data-reveal>About</p>
+<!-- About -->
+<section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+        <p class="label">01 / About</p>
+        <h2 id="about-h">Reliable ML, built to be used</h2>
         <div class="about-grid">
-            <div class="about-side" data-reveal>
-                <div class="about-photo-wrap">
-                    <img src="my.png" alt="Muhammad Murtaza" class="about-photo" onerror="this.parentElement.classList.add('no-photo')">
-                </div>
-                <div class="about-links">
-                    <a href="https://github.com/murtazakhan7" target="_blank" rel="noopener" class="link-pill">
-                        <svg class="ico"><use href="#i-github"/></svg> GitHub
-                    </a>
-                    <a href="https://linkedin.com/in/muhammad-murtaza-6444792a9" target="_blank" rel="noopener" class="link-pill">
-                        <svg class="ico"><use href="#i-linkedin"/></svg> LinkedIn
-                    </a>
-                    <a href="mailto:murtazamuhammad508@gmail.com" class="link-pill">
-                        <svg class="ico"><use href="#i-mail"/></svg> Email
-                    </a>
-                </div>
-            </div>
-
-            <div class="about-main">
-                <h2 class="section-title" data-reveal>I build AI systems that actually ship.</h2>
-
-                <div class="about-body" data-reveal>
-                    <p>
-                        I'm a Computer Science graduate from GIKI (Class of 2026, CGPA 3.54, Dean's Honor Roll),
-                        based in Lahore. My work sits where applied ML meets backend engineering — LoRA
-                        fine-tuning Flan-T5, building RAG pipelines over ChromaDB, and orchestrating stateful
-                        agents with LangGraph behind async FastAPI services.
-                    </p>
-                    <p>
-                        I currently work as a <strong>Product Experience Analyst at US Mobile</strong>, resolving
-                        customer issues over live chat across plans, data, eSIM, APN configuration, international
-                        roaming, and device troubleshooting. Before that I interned at <strong>Techlogix</strong> on
-                        LEAP, a Spring Boot system digitizing SECP Pakistan's regulatory workflows — gathering and
-                        prioritizing requirements, translating BPR into structured workflow specifications, and
-                        proposing an AI chatbot with RAG over SECP policy documents after identifying a gap in how
-                        consumers navigate them.
-                    </p>
-                    <p>
-                        My Final Year Project, <strong>HealthAtlas</strong>, runs a YOLO11 → TrOCR → Flan-T5 XL →
-                        RxNorm pipeline with DrugBank interaction checking, surfacing clinically significant
-                        drug–drug interaction flags before the pharmacist dispenses. <strong>TalimBot</strong>, my
-                        Alibaba Cloud AI Hackathon entry, was selected for on-site presentation.
-                    </p>
-                </div>
-
-                <div class="about-facts">
-                    <div class="fact-card" data-reveal>
-                        <div class="fact-icon"><svg class="ico ico-lg"><use href="#i-cap"/></svg></div>
-                        <div class="fact-body">
-                            <div class="fact-title">B.S. Computer Science</div>
-                            <div class="fact-sub">Ghulam Ishaq Khan Institute (GIKI) · Sep 2022 – Jun 2026</div>
-                            <div class="fact-detail">CGPA 3.54 / 4.0 · Dean's Honor Roll (5 semesters)</div>
-                            <div class="fact-detail">Coursework: Machine Learning, Deep Learning, Generative AI, DSA, OOP, Design &amp; Analysis of Algorithms, DevOps</div>
-                        </div>
-                    </div>
-                    <div class="fact-card" data-reveal>
-                        <div class="fact-icon"><svg class="ico ico-lg"><use href="#i-trophy"/></svg></div>
-                        <div class="fact-body">
-                            <div class="fact-title">Alibaba Cloud AI Hackathon Pakistan 2026</div>
-                            <div class="fact-sub">TalimBot — AI-Powered Interview Coach &amp; Hiring Assistant</div>
-                            <div class="fact-detail">One of ~1,100 teams invited to present on-site, from 3,000 shortlisted entries.</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ── Experience ── -->
-<section id="experience" class="section experience-section">
-    <div class="container">
-        <p class="section-label" data-reveal>Experience</p>
-        <h2 class="section-title" data-reveal>Where I've worked</h2>
-
-        <div class="timeline">
-            <!-- US Mobile -->
-            <article class="exp-card exp-card--current glass" data-reveal>
-                <div class="exp-header">
-                    <div class="exp-title-block">
-                        <span class="exp-badge-now">Current</span>
-                        <h3 class="exp-role">Product Experience Analyst</h3>
-                        <p class="exp-company">US Mobile <span class="exp-note">— US-based MVNO on Verizon, AT&amp;T, and T-Mobile</span></p>
-                    </div>
-                    <div class="exp-meta">
-                        <span class="exp-date">Sep 2026 – Present</span>
-                        <span class="exp-location">Lahore, Pakistan</span>
-                    </div>
-                </div>
-                <ul class="exp-bullets">
-                    <li>Resolve customer issues over live chat on plans, data, eSIM, APN configuration, international roaming, and international long distance (ILD)</li>
-                    <li>Troubleshoot devices and networks end to end, checking compatibility from a single IMEI for network bands, VoLTE, 5G, and eSIM support</li>
-                    <li>Carry out account-level changes in the internal admin portal during troubleshooting, with security verification on every interaction</li>
-                    <li>Maintain a ~95% CSAT score (Oct 2026)</li>
-                </ul>
-                <div class="exp-tags">
-                    <span class="tag">Live Chat Support</span>
-                    <span class="tag">eSIM &amp; APN</span>
-                    <span class="tag">IMEI Diagnostics</span>
-                    <span class="tag">Admin Portal</span>
-                    <span class="tag">Slack</span>
-                    <span class="tag">NEST (Internal AI Assistant)</span>
-                    <span class="tag">Tailscale</span>
-                </div>
-            </article>
-
-            <!-- Techlogix -->
-            <article class="exp-card glass" data-reveal>
-                <div class="exp-header">
-                    <div class="exp-title-block">
-                        <h3 class="exp-role">Software Engineering Intern</h3>
-                        <p class="exp-company">Techlogix <span class="exp-note">— Client: SECP Pakistan</span></p>
-                    </div>
-                    <div class="exp-meta">
-                        <span class="exp-date">Jul 2025 – Sep 2025</span>
-                        <span class="exp-location">Islamabad / Rawalpindi, Pakistan</span>
-                    </div>
-                </div>
-                <ul class="exp-bullets">
-                    <li>Gathered and prioritized requirements for LEAP, a Spring Boot system digitizing SECP's compliance and approval processes</li>
-                    <li>Translated BPR requirements into structured workflow specifications, writing and refining SRS documents onsite with SECP stakeholders</li>
-                    <li>Modeled SECP's regulatory workflows in BPMN using Spring Tool Suite</li>
-                    <li>Identified a gap in how consumers navigate SECP policies and proposed an AI chatbot using RAG over policy documents</li>
-                    <li>Mentored SECP interns and participated in an Agile/Scrum team across daily standups and sprint cycles</li>
-                </ul>
-                <div class="exp-tags">
-                    <span class="tag">Requirements Gathering</span>
-                    <span class="tag">BPR → Workflow</span>
-                    <span class="tag">BPMN</span>
-                    <span class="tag">SRS</span>
-                    <span class="tag">RAG Proposal</span>
-                    <span class="tag">Agile / Scrum</span>
-                </div>
-            </article>
-        </div>
-
-        <!-- Training & leadership -->
-        <h3 class="subsection-title" data-reveal>Training &amp; Leadership</h3>
-        <div class="mini-grid">
-            <article class="mini-card glass" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-layers"/></svg></span>
-                    <span class="mini-date">Aug 2026</span>
-                </div>
-                <h4>Erasmus+ CatchVR Summer Bootcamp</h4>
-                <p>Guest participant at GIKI in an Erasmus+ co-funded programme covering IoT, AR/VR, Digital Twin, Unity 3D, and Python/AI fundamentals. Final project: a VR Furniture &amp; Room Customizer System built in Unity with AR.</p>
-                <div class="mini-tags">
-                    <span class="tag tag-plain">Unity 3D</span>
-                    <span class="tag tag-plain">AR / VR</span>
-                    <span class="tag tag-plain">Digital Twin</span>
-                    <span class="tag tag-plain">IoT</span>
-                </div>
-            </article>
-
-            <article class="mini-card glass" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-wrench"/></svg></span>
-                    <span class="mini-date">2022 – 2024</span>
-                </div>
-                <h4>Formula GIKI — Technical Team</h4>
-                <p>Modeled and analyzed electric vehicle subsystems in MATLAB/Simulink. Represented Pakistan at IMechE Formula Student UK, Silverstone.</p>
-                <div class="mini-tags">
-                    <span class="tag tag-plain">MATLAB / Simulink</span>
-                    <span class="tag tag-plain">EV Systems</span>
-                </div>
-            </article>
-
-            <article class="mini-card glass" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-globe"/></svg></span>
-                    <span class="mini-date">2022 – 2026</span>
-                </div>
-                <h4>ASHRAE GIKI — Liaison Member</h4>
-                <p>Organized an AutoShow event with 200+ attendees, handling logistics and cross-department coordination.</p>
-                <div class="mini-tags">
-                    <span class="tag tag-plain">Event Management</span>
-                </div>
-            </article>
-
-            <article class="mini-card glass" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-spark"/></svg></span>
-                    <span class="mini-date">2023</span>
-                </div>
-                <h4>Hult Prize — Competitor</h4>
-                <p>International social entrepreneurship competition. Developed and pitched a scalable social impact startup concept.</p>
-                <div class="mini-tags">
-                    <span class="tag tag-plain">Entrepreneurship</span>
-                </div>
-            </article>
-        </div>
-    </div>
-</section>
-
-<!-- ── Projects ── -->
-<section id="projects" class="section projects-section">
-    <div class="container">
-        <p class="section-label" data-reveal>Projects</p>
-        <h2 class="section-title" data-reveal>Things I've built</h2>
-
-        <div class="bento">
-
-            <!-- TalimBot — featured, wide -->
-            <article class="tile tile--feature glass" data-reveal data-spotlight>
-                <div class="tile-top">
-                    <div class="tile-badges">
-                        <span class="badge badge-accent">Hackathon Finalist</span>
-                        <span class="badge badge-plain">Oct 2026</span>
-                    </div>
-                    <div class="tile-links">
-                        <a href="https://github.com/murtazakhan7/TalimBot" target="_blank" rel="noopener" class="icon-link" aria-label="TalimBot on GitHub">
-                            <svg class="ico"><use href="#i-github"/></svg>
-                        </a>
-                    </div>
-                </div>
-
-                <h3 class="tile-title">TalimBot: AI-Powered Interview Coach &amp; Hiring Assistant for Pakistan</h3>
-                <p class="tile-lede">Voice-first interview coaching and hiring assistant — a LangGraph state machine enforces domain coverage, so the interview cannot drift.</p>
-
-                <div class="tile-cols">
-                    <ul class="tile-list">
-                        <li>React (Vite) frontend over an async FastAPI backend split into auth, interview, history, CV/JD parsing, and proctor routers</li>
-                        <li>LangGraph orchestrates stateful interviews and calls GPT-oss-120b on Groq for question generation, evaluation, and scoring</li>
-                    </ul>
-                    <ul class="tile-list">
-                        <li>Voice loop built on MediaRecorder capture, Deepgram Nova-3 transcription, and ElevenLabs text-to-speech</li>
-                        <li>JWT + bcrypt sessions; users, interviews, Q&amp;A, and scores stored in PostgreSQL</li>
-                    </ul>
-                </div>
-
-                <p class="tile-callout">
-                    <svg class="ico"><use href="#i-trophy"/></svg>
-                    One of ~1,100 teams invited to present on-site at the Alibaba Cloud AI Hackathon Pakistan 2026, from 3,000 shortlisted entries.
+            <figure class="portrait">
+                <img src="my.png" alt="Portrait of Muhammad Murtaza" width="320" height="320" loading="lazy">
+            </figure>
+            <div class="about-text">
+                <p>
+                    I am a Computer Science graduate of GIKI (class of 2026, Academic Distinction) working at the point where
+                    applied machine learning meets backend and mobile engineering. At Crowdception I am the sole engineer on the
+                    translation feature of XRCare, a smart-glasses platform for nurse training and clinical support.
                 </p>
-
-                <div class="tile-tech">
-                    <span class="tag">React (Vite)</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">GPT-oss-120b</span><span class="tag">Groq</span><span class="tag">Deepgram Nova-3</span><span class="tag">ElevenLabs</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span><span class="tag">bcrypt</span>
-                </div>
-            </article>
-
-            <!-- HealthAtlas — tall -->
-            <article class="tile tile--tall glass" data-reveal data-spotlight>
-                <div class="tile-top">
-                    <div class="tile-badges">
-                        <span class="badge badge-accent">FYP</span>
-                        <span class="badge badge-plain">AI / Healthcare</span>
-                    </div>
-                    <div class="tile-links">
-                        <a href="https://github.com/rafay-imran8/medical-prescription-digitization" target="_blank" rel="noopener" class="icon-link" aria-label="HealthAtlas on GitHub">
-                            <svg class="ico"><use href="#i-github"/></svg>
-                        </a>
-                    </div>
-                </div>
-
-                <h3 class="tile-title">HealthAtlas</h3>
-                <p class="tile-lede">AI healthcare platform for prescription digitization and drug safety.</p>
-
-                <ol class="tile-pipeline">
-                    <li>YOLO11 field detection</li>
-                    <li>TrOCR text recognition</li>
-                    <li>Flan-T5 XL correction</li>
-                    <li>RxNorm normalization</li>
-                    <li>DrugBank interaction check</li>
-                </ol>
-
-                <ul class="tile-list">
-                    <li>Spring Boot backend, React frontend, and FastAPI ML microservices; PostgreSQL on AWS RDS, containerized with Docker</li>
-                    <li>Surfaces clinically significant drug–drug interaction flags before the pharmacist dispenses</li>
-                    <li>Flags any field where model confidence falls below 90%, so a human reviews only the uncertain results</li>
-                </ul>
-
-                <div class="tile-tech">
-                    <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">YOLO11</span><span class="tag">TrOCR</span><span class="tag">Flan-T5 XL</span><span class="tag">PostgreSQL</span><span class="tag">AWS RDS</span><span class="tag">Docker</span>
-                </div>
-            </article>
-
-            <!-- RAG Research Paper Assistant -->
-            <article class="tile glass" data-reveal data-spotlight>
-                <div class="tile-top">
-                    <div class="tile-badges"><span class="badge badge-accent">RAG / LLM</span></div>
-                    <div class="tile-links">
-                        <a href="https://github.com/murtazakhan7/Research-Paper-Assistant" target="_blank" rel="noopener" class="icon-link" aria-label="RAG Research Paper Assistant on GitHub">
-                            <svg class="ico"><use href="#i-github"/></svg>
-                        </a>
-                    </div>
-                </div>
-                <h3 class="tile-title">RAG-Based Research Paper Assistant</h3>
-                <p class="tile-lede">Transformer models and semantic search over 117K ML-ArXiv papers.</p>
-                <ul class="tile-list">
-                    <li>Encoder-only abstract classification at 81.4% accuracy, decoder-only academic text generation, and encoder-decoder abstractive summarization</li>
-                    <li>RAG with Qwen2.5-7B-Instruct, 800-character chunks at 150 overlap, and ChromaDB vector indexing for citation-grounded answers</li>
-                    <li>8-bit quantization, MD5-based incremental indexing, and answers constrained strictly to retrieved context</li>
-                </ul>
-                <div class="tile-tech">
-                    <span class="tag">PyTorch</span><span class="tag">BERT</span><span class="tag">GPT</span><span class="tag">T5</span><span class="tag">Qwen2.5-7B</span><span class="tag">ChromaDB</span><span class="tag">LangChain</span>
-                </div>
-            </article>
-
-            <!-- EmotiBot -->
-            <article class="tile glass" data-reveal data-spotlight>
-                <div class="tile-top">
-                    <div class="tile-badges"><span class="badge badge-accent">Multimodal AI</span></div>
-                    <div class="tile-links">
-                        <a href="https://github.com/murtazakhan7/EmotiBot-A-Multimodal-Emotion-Aware-Chatbot" target="_blank" rel="noopener" class="icon-link" aria-label="EmotiBot on GitHub">
-                            <svg class="ico"><use href="#i-github"/></svg>
-                        </a>
-                    </div>
-                </div>
-                <h3 class="tile-title">EmotiBot</h3>
-                <p class="tile-lede">Multimodal emotion-aware chatbot.</p>
-                <ul class="tile-list">
-                    <li>Flan-T5 fine-tuned with LoRA for empathetic dialogue generation</li>
-                    <li>Vision Transformer for facial emotion recognition, fused with text sentiment for multimodal alignment</li>
-                    <li>Confidence estimation flags mismatches between the visual and text modalities; emotion classification evaluated with F1</li>
-                </ul>
-                <div class="tile-tech">
-                    <span class="tag">PyTorch</span><span class="tag">Flan-T5</span><span class="tag">LoRA</span><span class="tag">Vision Transformer</span><span class="tag">Gradio</span>
-                </div>
-            </article>
-
-            <!-- I.S. Wristworks -->
-            <article class="tile tile--wide glass" data-reveal data-spotlight>
-                <div class="tile-top">
-                    <div class="tile-badges">
-                        <span class="badge badge-live"><span class="live-dot"></span> Live</span>
-                        <span class="badge badge-plain">Client Work</span>
-                    </div>
-                    <div class="tile-links">
-                        <a href="https://iswristworks.vercel.app" target="_blank" rel="noopener" class="icon-link" aria-label="I.S. Wristworks live site">
-                            <svg class="ico"><use href="#i-external"/></svg>
-                        </a>
-                    </div>
-                </div>
-                <h3 class="tile-title">I.S. Wristworks</h3>
-                <p class="tile-lede">Luxury watch storefront, live at iswristworks.vercel.app.</p>
-                <ul class="tile-list">
-                    <li>Dedicated admin page where the owner adds, updates, and removes watches, protected by Firebase Authentication and Firestore security rules</li>
-                    <li>Cart-to-WhatsApp checkout with cart details prefilled; EmailJS notifies both the customer and the owner</li>
-                    <li>Category and sub-category filters plus sale, trending, and new collections; images and reviews in Cloudinary</li>
-                </ul>
-                <div class="tile-tech">
-                    <span class="tag">Next.js</span><span class="tag">Firebase Auth</span><span class="tag">Firestore</span><span class="tag">Cloudinary</span><span class="tag">EmailJS</span><span class="tag">Vercel</span>
-                </div>
-            </article>
-
-            <!-- CartIQ -->
-            <article class="tile tile--wide glass" data-reveal data-spotlight>
-                <div class="tile-top">
-                    <div class="tile-badges"><span class="badge badge-accent">Full-Stack</span></div>
-                    <div class="tile-links">
-                        <a href="https://github.com/murtazakhan7/CartIQ" target="_blank" rel="noopener" class="icon-link" aria-label="CartIQ on GitHub">
-                            <svg class="ico"><use href="#i-github"/></svg>
-                        </a>
-                    </div>
-                </div>
-                <h3 class="tile-title">CartIQ</h3>
-                <p class="tile-lede">Full-stack fashion e-commerce platform.</p>
-                <ul class="tile-list">
-                    <li>ProductVariant model for per-size stock tracking, so customers see availability and final delivered cost before committing</li>
-                    <li>Similar-products algorithm with subcategory-first matching and category-level fallback</li>
-                    <li>Eliminated N+1 queries with select_related and prefetch_related; JWT auth, Docker Compose, GitHub Actions CI/CD</li>
-                </ul>
-                <div class="tile-tech">
-                    <span class="tag">Django REST Framework</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Docker Compose</span><span class="tag">JWT</span>
-                </div>
-            </article>
-        </div>
-
-        <!-- More work -->
-        <h3 class="subsection-title" data-reveal>More work</h3>
-        <div class="mini-grid">
-            <a class="mini-card mini-card--link glass" href="https://github.com/murtazakhan7/SignSpeak-Real-Time-Sign-Language-to-Speech" target="_blank" rel="noopener" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-cpu"/></svg></span>
-                    <svg class="ico mini-go"><use href="#i-arrow"/></svg>
-                </div>
-                <h4>SignSpeak</h4>
-                <p>Real-time sign language to speech — 97.8% accuracy across 36 gesture classes with Mediapipe hand tracking and a fine-tuned ResNet.</p>
-                <div class="mini-tags"><span class="tag tag-plain">TensorFlow</span><span class="tag tag-plain">ResNet</span><span class="tag tag-plain">Streamlit</span></div>
-            </a>
-
-            <a class="mini-card mini-card--link glass" href="https://github.com/murtazakhan7/Hybrid-Data-Engineering-Pipeline" target="_blank" rel="noopener" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-layers"/></svg></span>
-                    <svg class="ico mini-go"><use href="#i-arrow"/></svg>
-                </div>
-                <h4>Hybrid Data Engineering Pipeline</h4>
-                <p>Lambda Architecture with Kafka ingestion and Spark Structured Streaming — end-to-end streaming latency under 30 seconds.</p>
-                <div class="mini-tags"><span class="tag tag-plain">Kafka</span><span class="tag tag-plain">Spark</span><span class="tag tag-plain">Docker</span></div>
-            </a>
-
-            <a class="mini-card mini-card--link glass" href="https://github.com/murtazakhan7/E-Store-using-Spring-Boot" target="_blank" rel="noopener" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-code"/></svg></span>
-                    <svg class="ico mini-go"><use href="#i-arrow"/></svg>
-                </div>
-                <h4>E-Store Platform</h4>
-                <p>Spring Boot e-commerce backend with JPA/Hibernate, stateless JWT, OAuth2 social login, and endpoint-level Spring Security.</p>
-                <div class="mini-tags"><span class="tag tag-plain">Spring Boot</span><span class="tag tag-plain">JPA</span><span class="tag tag-plain">OAuth2</span></div>
-            </a>
-
-            <a class="mini-card mini-card--link glass" href="https://github.com/murtazakhan7/GIKI-Connect" target="_blank" rel="noopener" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-globe"/></svg></span>
-                    <svg class="ico mini-go"><use href="#i-arrow"/></svg>
-                </div>
-                <h4>GIKI Connect</h4>
-                <p>Django platform connecting GIKI students and alumni through role-based Student, Alumni, and Admin interfaces.</p>
-                <div class="mini-tags"><span class="tag tag-plain">Django</span><span class="tag tag-plain">DRF</span><span class="tag tag-plain">SQLite</span></div>
-            </a>
-
-            <a class="mini-card mini-card--link glass" href="https://github.com/murtazakhan7/Machine-Learning-in-Parallel-Using-OpenMP-and-MPI" target="_blank" rel="noopener" data-reveal>
-                <div class="mini-head">
-                    <span class="mini-icon"><svg class="ico"><use href="#i-cpu"/></svg></span>
-                    <svg class="ico mini-go"><use href="#i-arrow"/></svg>
-                </div>
-                <h4>Parallelized ML Pipelines</h4>
-                <p>Preprocessing, training, and evaluation parallelized with OpenMP and MPI; scalability and speedup analysis across workloads.</p>
-                <div class="mini-tags"><span class="tag tag-plain">OpenMP</span><span class="tag tag-plain">MPI</span><span class="tag tag-plain">C++</span></div>
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- ── Skills ── -->
-<section id="skills" class="section skills-section">
-    <div class="container">
-        <p class="section-label" data-reveal>Skills</p>
-        <h2 class="section-title" data-reveal>Technical stack</h2>
-
-        <div class="skills-grid">
-            <div class="skill-group glass" data-reveal>
-                <h3 class="skill-group-title"><span class="skill-icon"><svg class="ico"><use href="#i-code"/></svg></span> Languages</h3>
-                <div class="chips">
-                    <span class="chip chip-primary">Python</span>
-                    <span class="chip chip-primary">SQL</span>
-                    <span class="chip">JavaScript</span>
-                    <span class="chip">Java</span>
-                    <span class="chip">C++</span>
-                    <span class="chip">HTML / CSS</span>
-                </div>
-            </div>
-
-            <div class="skill-group glass" data-reveal>
-                <h3 class="skill-group-title"><span class="skill-icon"><svg class="ico"><use href="#i-layers"/></svg></span> Frameworks</h3>
-                <div class="chips">
-                    <span class="chip chip-primary">FastAPI</span>
-                    <span class="chip chip-primary">Spring Boot</span>
-                    <span class="chip chip-primary">Django REST Framework</span>
-                    <span class="chip">React</span>
-                    <span class="chip">Next.js</span>
-                    <span class="chip">Spring Security</span>
-                    <span class="chip">Hibernate / JPA</span>
-                </div>
-            </div>
-
-            <div class="skill-group glass skill-group--wide" data-reveal>
-                <h3 class="skill-group-title"><span class="skill-icon"><svg class="ico"><use href="#i-cpu"/></svg></span> AI / ML</h3>
-                <div class="chips">
-                    <span class="chip chip-primary">PyTorch</span>
-                    <span class="chip chip-primary">LangGraph</span>
-                    <span class="chip chip-primary">RAG</span>
-                    <span class="chip chip-primary">LoRA (Flan-T5)</span>
-                    <span class="chip">Hugging Face</span>
-                    <span class="chip">LangChain</span>
-                    <span class="chip">ChromaDB</span>
-                    <span class="chip">Semantic Search</span>
-                    <span class="chip">8-bit Quantization</span>
-                    <span class="chip">Deepgram (STT)</span>
-                    <span class="chip">ElevenLabs (TTS)</span>
-                    <span class="chip">YOLO11</span>
-                    <span class="chip">TrOCR</span>
-                    <span class="chip">TensorFlow</span>
-                    <span class="chip">scikit-learn</span>
-                    <span class="chip">NumPy</span>
-                    <span class="chip">pandas</span>
-                    <span class="chip">NLP</span>
-                    <span class="chip">Computer Vision</span>
-                    <span class="chip">Model Evaluation</span>
-                </div>
-            </div>
-
-            <div class="skill-group glass" data-reveal>
-                <h3 class="skill-group-title"><span class="skill-icon"><svg class="ico"><use href="#i-cloud"/></svg></span> Cloud &amp; DevOps</h3>
-                <div class="chips">
-                    <span class="chip chip-primary">Docker</span>
-                    <span class="chip chip-primary">AWS (EC2, RDS, S3)</span>
-                    <span class="chip">Docker Compose</span>
-                    <span class="chip">GitHub Actions</span>
-                    <span class="chip">CI / CD</span>
-                    <span class="chip">Linux</span>
-                    <span class="chip">Git</span>
-                    <span class="chip">Firebase</span>
-                    <span class="chip">Vercel</span>
-                    <span class="chip">Cloudinary</span>
-                    <span class="chip">PostgreSQL</span>
-                    <span class="chip">SQLite</span>
-                </div>
-            </div>
-
-            <div class="skill-group glass" data-reveal>
-                <h3 class="skill-group-title"><span class="skill-icon"><svg class="ico"><use href="#i-wrench"/></svg></span> Tools</h3>
-                <div class="chips">
-                    <span class="chip">Slack</span>
-                    <span class="chip">NEST (Internal AI Assistant)</span>
-                    <span class="chip">Tailscale</span>
-                    <span class="chip">Spring Tool Suite</span>
-                    <span class="chip">Unity 3D</span>
-                    <span class="chip">MATLAB / Simulink</span>
-                    <span class="chip">Gradio</span>
-                    <span class="chip">Streamlit</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ── Contact ── -->
-<section id="contact" class="section contact-section">
-    <div class="container">
-        <p class="section-label" data-reveal>Contact</p>
-        <h2 class="section-title" data-reveal>Let's talk</h2>
-
-        <div class="contact-layout">
-            <div class="contact-left" data-reveal>
-                <p class="contact-intro">
-                    I'm open to AI Engineering and Software Engineering roles. If you're building something
-                    worth building, or you have an opportunity worth discussing, my inbox is open.
+                <p>
+                    My final year project, HealthAtlas, digitizes handwritten prescriptions with a multi-stage vision and language
+                    pipeline. My hackathon project, TalimBot, was shortlisted at the Alibaba Cloud AI Hackathon Pakistan 2026.
                 </p>
-                <div class="contact-cards">
-                    <a href="mailto:murtazamuhammad508@gmail.com" class="contact-card glass">
-                        <span class="contact-icon"><svg class="ico"><use href="#i-mail"/></svg></span>
-                        <span class="contact-text">
-                            <span class="contact-label">Email</span>
-                            <span class="contact-value">murtazamuhammad508@gmail.com</span>
-                        </span>
-                        <svg class="ico contact-arrow"><use href="#i-arrow"/></svg>
-                    </a>
-                    <a href="https://linkedin.com/in/muhammad-murtaza-6444792a9" target="_blank" rel="noopener" class="contact-card glass">
-                        <span class="contact-icon"><svg class="ico"><use href="#i-linkedin"/></svg></span>
-                        <span class="contact-text">
-                            <span class="contact-label">LinkedIn</span>
-                            <span class="contact-value">muhammad-murtaza-6444792a9</span>
-                        </span>
-                        <svg class="ico contact-arrow"><use href="#i-arrow"/></svg>
-                    </a>
-                    <a href="https://github.com/murtazakhan7" target="_blank" rel="noopener" class="contact-card glass">
-                        <span class="contact-icon"><svg class="ico"><use href="#i-github"/></svg></span>
-                        <span class="contact-text">
-                            <span class="contact-label">GitHub</span>
-                            <span class="contact-value">github.com/murtazakhan7</span>
-                        </span>
-                        <svg class="ico contact-arrow"><use href="#i-arrow"/></svg>
-                    </a>
-                    <a href="tel:+923190195270" class="contact-card glass">
-                        <span class="contact-icon"><svg class="ico"><use href="#i-phone"/></svg></span>
-                        <span class="contact-text">
-                            <span class="contact-label">Phone</span>
-                            <span class="contact-value">+92 319-0195270</span>
-                        </span>
-                        <svg class="ico contact-arrow"><use href="#i-arrow"/></svg>
-                    </a>
+                <div class="callout">
+                    <h3>Research interests</h3>
+                    <p>
+                        Uncertainty estimation for multilingual speech and multimodal pipelines, so a system can tell when its output
+                        is likely wrong; real-time AI on wearable devices such as smart glasses; and reliable machine learning for healthcare.
+                    </p>
                 </div>
-            </div>
-
-            <div class="contact-right" data-reveal>
-                <form class="contact-form glass" id="contactForm" novalidate>
-                    <div class="form-row">
-                        <div class="form-field">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
-                        </div>
-                        <div class="form-field">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
-                        </div>
-                    </div>
-                    <div class="form-field">
-                        <label for="subject">Subject</label>
-                        <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
-                    </div>
-                    <div class="form-field">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Tell me more..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary form-submit">
-                        <svg class="ico"><use href="#i-send"/></svg> Send Message
-                    </button>
-                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
-                </form>
             </div>
         </div>
     </div>
 </section>
 
-<!-- ── Footer ── -->
+<!-- Experience -->
+<section class="section" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+        <p class="label">02 / Experience</p>
+        <h2 id="exp-h">Where I have worked</h2>
+
+        <ol class="timeline">
+            <li class="job reveal">
+                <div class="job-head">
+                    <div>
+                        <h3>Associate Software Engineer</h3>
+                        <p class="org">Crowdception Inc. <span>Product: XRCare, smart-glasses platform for nurse training and clinical support</span></p>
+                    </div>
+                    <p class="when"><span class="pill pill-live">Current</span> Dec 2026 to present<br>Lahore, Pakistan</p>
+                </div>
+                <ul>
+                    <li>Sole engineer on XRCare's translation feature: developing a real-time multilingual speech translation and live video streaming prototype for Ray-Ban Meta smart glasses; designed a privacy-oriented architecture with speech recognition on the phone and translation and speech synthesis in the viewer's browser, so the server only relays video and text.</li>
+                    <li>Built a Flutter Android app that streams glasses video (Meta Wearables Device Access Toolkit) and microphone audio (Bluetooth HFP) to a relay server, with on-device speech recognition, viewable live through a shareable web link and deployed on AWS for internal testing; received about 14 fps from the glasses with no dropped frames in a 60-second test.</li>
+                    <li>Built and benchmarked a server-side pipeline (voice activity detection, Whisper, Opus-MT, M2M100, neural text-to-speech) across five languages and 20 translation directions for accuracy, latency, and memory; it now serves as the fallback and reference implementation.</li>
+                    <li>Found that translation altered numbers in about one in six number-heavy test sentences; added number masking with automatic retry and fallback, cutting flagged cases from 34 to 13 per 200 sentences, and cut first-audio latency by 25 to 45% with clause-level speech synthesis.</li>
+                </ul>
+            </li>
+
+            <li class="job reveal">
+                <div class="job-head">
+                    <div>
+                        <h3>Product Experience Analyst</h3>
+                        <p class="org">US Mobile <span>US-based MVNO on Verizon, AT&amp;T and T-Mobile</span></p>
+                    </div>
+                    <p class="when">Sep 2026 to Dec 2026<br>Lahore, Pakistan</p>
+                </div>
+                <ul>
+                    <li>Resolved customer issues over live chat on plans, data, eSIM, APN configuration, international roaming, and international long distance.</li>
+                    <li>Troubleshot devices and networks end to end, checking compatibility from a single IMEI for network bands, VoLTE, 5G, and eSIM support.</li>
+                    <li>Carried out account-level changes in the internal admin portal during troubleshooting, with security verification on every interaction.</li>
+                    <li>Maintained a CSAT score of about 95% (Oct 2026).</li>
+                </ul>
+            </li>
+
+            <li class="job reveal">
+                <div class="job-head">
+                    <div>
+                        <h3>Software Engineering Intern</h3>
+                        <p class="org">Techlogix <span>Client: Securities and Exchange Commission of Pakistan (SECP)</span></p>
+                    </div>
+                    <p class="when">Jul 2025 to Sep 2025<br>Islamabad, Pakistan</p>
+                </div>
+                <ul>
+                    <li>Contributed to LEAP, a Spring Boot system digitizing SECP's regulatory compliance and approval workflows, in a client-facing Agile team.</li>
+                    <li>Gathered requirements onsite with SECP stakeholders, modeled business processes in BPMN, wrote SRS and BPR documentation, and supported user acceptance testing.</li>
+                    <li>Mentored SECP interns.</li>
+                    <li>Identified a gap in how consumers navigate SECP policies and proposed an AI chatbot using retrieval-augmented generation over policy documents.</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- Projects -->
+<section class="section" id="projects" aria-labelledby="proj-h">
+    <div class="wrap">
+        <p class="label">03 / Projects</p>
+        <h2 id="proj-h">Selected work</h2>
+
+        <div class="cards">
+
+            <article class="card card-wide reveal">
+                <header>
+                    <div>
+                        <p class="kicker">Final Year Project</p>
+                        <h3>HealthAtlas: AI pipeline for handwritten prescription digitization</h3>
+                    </div>
+                    <a class="icon-link" href="https://github.com/rafay-imran8/medical-prescription-digitization" target="_blank" rel="noopener" aria-label="HealthAtlas on GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg>
+                    </a>
+                </header>
+                <dl>
+                    <div><dt>Problem</dt><dd>Handwritten prescriptions contribute to preventable medication errors in Pakistan's underserved healthcare system. HealthAtlas turns them into digital records for doctors and patients, with drug names patients can understand, drug interaction warnings, and analytics dashboards showing which diseases are rising and which medicines sell most.</dd></div>
+                    <div><dt>My role</dt><dd>Led a team of 4. Built the backend, the AI pipeline and the FastAPI microservices, added confidence-based human review (fields below 90% go to manual checking), and proposed the local dictionary that maps the drug names doctors write in Pakistan to standard names. Deployed on our own GPU server behind a reverse proxy and Cloudflare, with a Spring Boot backend, React web app and Flutter mobile app.</dd></div>
+                    <div><dt>Stack</dt><dd><ul class="tags"><li>YOLO11</li><li>TrOCR</li><li>Flan-T5 XL</li><li>RxNorm</li><li>FastAPI</li><li>Spring Boot</li><li>React</li><li>Flutter</li><li>PostgreSQL</li><li>Docker</li></ul></dd></div>
+                    <div><dt>Result</dt><dd>YOLO11 field detection reached 0.80 mAP50 on about 7,000 annotated images. A health technology entrepreneur expressed deployment interest.</dd></div>
+                </dl>
+            </article>
+
+            <article class="card reveal">
+                <header>
+                    <div>
+                        <p class="kicker">Alibaba Cloud AI Hackathon Pakistan 2026</p>
+                        <h3>TalimBot: voice-first interview coach</h3>
+                    </div>
+                    <a class="icon-link" href="https://github.com/murtazakhan7/TalimBot" target="_blank" rel="noopener" aria-label="TalimBot on GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg>
+                    </a>
+                </header>
+                <dl>
+                    <div><dt>Problem</dt><dd>Candidates in Pakistan's job market need interview practice tailored to a specific job description and their CV, with feedback they can act on.</dd></div>
+                    <div><dt>My role</dt><dd>Built the coach: stateful interviews orchestrated with LangGraph so every relevant domain is covered (questions, evaluation, scoring), and a real-time voice loop on an async FastAPI backend with JWT authentication. Candidates can retake the interview to see where they improved.</dd></div>
+                    <div><dt>Stack</dt><dd><ul class="tags"><li>LangGraph</li><li>GPT-oss-120b (Groq)</li><li>Deepgram Nova-3</li><li>ElevenLabs</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li></ul></dd></div>
+                    <div><dt>Result</dt><dd>Shortlisted among about 3,000 projects from over 16,000 applications, then one of about 1,100 teams invited to present on-site.</dd></div>
+                </dl>
+            </article>
+
+            <article class="card reveal">
+                <header>
+                    <div>
+                        <p class="kicker">RAG and transformers</p>
+                        <h3>Research Paper Assistant</h3>
+                    </div>
+                    <a class="icon-link" href="https://github.com/murtazakhan7/Research-Paper-Assistant" target="_blank" rel="noopener" aria-label="Research Paper Assistant on GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg>
+                    </a>
+                </header>
+                <dl>
+                    <div><dt>Problem</dt><dd>Finding and trusting answers across 117,000 ML-ArXiv papers.</dd></div>
+                    <div><dt>My role</dt><dd>Built semantic search and citation-grounded question answering with RAG (Qwen2.5-7B-Instruct, 800-character chunks with 150 overlap, ChromaDB, 8-bit quantization, MD5-based incremental indexing), with answers constrained to retrieved context to limit hallucinations. Also implemented encoder-only, decoder-only and encoder-decoder transformers.</dd></div>
+                    <div><dt>Stack</dt><dd><ul class="tags"><li>PyTorch</li><li>BERT</li><li>T5</li><li>Qwen2.5-7B-Instruct</li><li>ChromaDB</li><li>LangChain</li></ul></dd></div>
+                    <div><dt>Result</dt><dd>81.4% accuracy for the encoder-only abstract classifier.</dd></div>
+                </dl>
+            </article>
+
+            <article class="card reveal">
+                <header>
+                    <div>
+                        <p class="kicker">Computer vision</p>
+                        <h3>SignSpeak: sign language to speech</h3>
+                    </div>
+                    <a class="icon-link" href="https://github.com/murtazakhan7/SignSpeak-Real-Time-Sign-Language-to-Speech" target="_blank" rel="noopener" aria-label="SignSpeak on GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg>
+                    </a>
+                </header>
+                <dl>
+                    <div><dt>Problem</dt><dd>Helping sign language users communicate with people who do not know sign language.</dd></div>
+                    <div><dt>My role</dt><dd>Built the real-time translator: Mediapipe hand tracking feeding a fine-tuned ResNet classifier, trained with two-phase transfer learning, label smoothing, dropout and data augmentation. Deployed as a Streamlit app with live webcam inference and offline text-to-speech.</dd></div>
+                    <div><dt>Stack</dt><dd><ul class="tags"><li>TensorFlow</li><li>ResNet</li><li>Mediapipe</li><li>OpenCV</li><li>Streamlit</li></ul></dd></div>
+                    <div><dt>Result</dt><dd>97.8% accuracy across 36 gesture classes.</dd></div>
+                </dl>
+            </article>
+
+            <article class="card reveal">
+                <header>
+                    <div>
+                        <p class="kicker">Parallel computing, course project</p>
+                        <h3>Hybrid MPI + OpenMP ML pipeline</h3>
+                    </div>
+                    <a class="icon-link" href="https://github.com/murtazakhan7/Machine-Learning-in-Parallel-Using-OpenMP-and-MPI" target="_blank" rel="noopener" aria-label="Hybrid MPI and OpenMP pipeline on GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg>
+                    </a>
+                </header>
+                <dl>
+                    <div><dt>Problem</dt><dd>Model selection is slow when candidate models are trained one after another.</dd></div>
+                    <div><dt>My role</dt><dd>Part of a team of 3. Built a C++ pipeline that trains logistic regression, random forest and MLP models concurrently (one MPI rank per model, OpenMP threads within) and evaluates them in parallel on 24,000 loan-approval records.</dd></div>
+                    <div><dt>Stack</dt><dd><ul class="tags"><li>C++</li><li>OpenMP</li><li>MPI</li></ul></dd></div>
+                    <div><dt>Result</dt><dd>Preprocessing took 0.48 s for 24,000 records on 2 threads. Load imbalance across models (MLP 38 s versus random forest 14 s) limited the speedup.</dd></div>
+                </dl>
+            </article>
+        </div>
+
+        <h3 class="sub">More projects</h3>
+        <ul class="more">
+            <li class="reveal">
+                <a href="https://github.com/murtazakhan7/EmotiBot-A-Multimodal-Emotion-Aware-Chatbot" target="_blank" rel="noopener">
+                    <strong>EmotiBot</strong>
+                    <span>Multimodal emotion-aware chatbot. Flan-T5 fine-tuned with LoRA for empathetic replies, a Vision Transformer for facial emotion, and confidence estimation that flags mismatches between modalities.</span>
+                    <em>PyTorch, LoRA, Vision Transformer, Gradio</em>
+                </a>
+            </li>
+            <li class="reveal">
+                <a href="https://github.com/murtazakhan7/Face-Detection-Anonymizer" target="_blank" rel="noopener">
+                    <strong>Face Detection Anonymizer</strong>
+                    <span>Privacy tool that blurs faces in images, videos and live webcam feeds, with adjustable blur strength.</span>
+                    <em>MediaPipe, OpenCV</em>
+                </a>
+            </li>
+            <li class="reveal">
+                <a href="https://github.com/murtazakhan7/Color-Detection-Tool" target="_blank" rel="noopener">
+                    <strong>Color Detection Tool</strong>
+                    <span>Detects objects of a user-specified color in images and video streams.</span>
+                    <em>Computer vision</em>
+                </a>
+            </li>
+            <li class="reveal">
+                <a href="https://github.com/murtazakhan7/Hybrid-Data-Engineering-Pipeline" target="_blank" rel="noopener">
+                    <strong>Hybrid Data Engineering Pipeline</strong>
+                    <span>Lambda architecture with Kafka ingestion and Spark Structured Streaming, with end-to-end streaming latency under 30 seconds.</span>
+                    <em>Kafka, Spark, PostgreSQL, Docker</em>
+                </a>
+            </li>
+            <li class="reveal">
+                <a href="https://github.com/murtazakhan7/CartIQ" target="_blank" rel="noopener">
+                    <strong>CartIQ</strong>
+                    <span>Full-stack fashion e-commerce platform with per-size stock tracking, a similar-products algorithm, and N+1 queries removed with select_related and prefetch_related.</span>
+                    <em>Django REST, React, PostgreSQL, Docker Compose</em>
+                </a>
+            </li>
+            <li class="reveal">
+                <a href="https://iswristworks.vercel.app" target="_blank" rel="noopener">
+                    <strong>I.S. Wristworks <span class="pill pill-live">Live</span></strong>
+                    <span>Client work: a luxury watch storefront with an owner admin page protected by Firebase Authentication, and cart-to-WhatsApp checkout.</span>
+                    <em>Next.js, Firebase, Cloudinary, Vercel</em>
+                </a>
+            </li>
+            <li class="reveal">
+                <a href="https://github.com/murtazakhan7/E-Store-using-Spring-Boot" target="_blank" rel="noopener">
+                    <strong>E-Store Platform</strong>
+                    <span>Spring Boot e-commerce backend with JPA and Hibernate, stateless JWT, OAuth2 social login, and endpoint-level Spring Security.</span>
+                    <em>Spring Boot, JPA, OAuth2</em>
+                </a>
+            </li>
+            <li class="reveal">
+                <a href="https://github.com/murtazakhan7/GIKI-Connect" target="_blank" rel="noopener">
+                    <strong>GIKI Connect</strong>
+                    <span>Django platform connecting GIKI students and alumni through role-based Student, Alumni and Admin interfaces.</span>
+                    <em>Django, DRF, SQLite</em>
+                </a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- Education and honors -->
+<section class="section" id="education" aria-labelledby="edu-h">
+    <div class="wrap">
+        <p class="label">04 / Education and honors</p>
+        <h2 id="edu-h">Education, honors and leadership</h2>
+
+        <div class="two-col">
+            <div>
+                <h3 class="sub sub-first">Education</h3>
+                <article class="entry reveal">
+                    <div class="entry-head">
+                        <h4>B.S. Computer Science</h4>
+                        <p class="when">2022 to 2026</p>
+                    </div>
+                    <p class="org">Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI), Topi, Pakistan</p>
+                    <ul>
+                        <li>CGPA 3.54/4.0 (87.72% per official GIKI grading equivalence); graduated with Academic Distinction.</li>
+                        <li>Ranked 7th of 41 in the CS department and 49th of 426 in the graduating batch; Dean's Honor Roll (5 semesters).</li>
+                        <li>Mathematics: Probability and Statistics, Calculus I and II, Linear Algebra II, Differential Equations and Linear Algebra, Numerical Analysis and Computational Methods.</li>
+                        <li>AI and computing: Artificial Intelligence, Generative AI with Large Language Models, Information Retrieval, Data Engineering, Design and Analysis of Algorithms, Parallel and Distributed Computing; independent study in deep learning.</li>
+                    </ul>
+                </article>
+
+                <h3 class="sub">Honors, awards and training</h3>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Alibaba Cloud AI Hackathon Pakistan 2026</h4><p class="when">2026</p></div>
+                    <ul><li>TalimBot shortlisted among about 3,000 projects from over 16,000 applications, then one of about 1,100 teams invited to present on-site.</li></ul>
+                </article>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Erasmus+ CATCH_VR Summer School</h4><p class="when">Aug 2026</p></div>
+                    <p class="org">Erasmus+ co-funded programme, hosted at GIKI, Swabi</p>
+                    <ul>
+                        <li>Selected as a fully funded participant in an EU-backed summer school on IoT, Digital Twins, and AR/VR, with international faculty and participants from European and Asian institutions.</li>
+                        <li>Built an AR chemical-lab safety prototype: AR glasses detect a chemical the user is about to handle and display its precautions, replacing a read-through of the full precautionary handbook.</li>
+                    </ul>
+                </article>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Merit Scholarships</h4><p class="when">Government of Pakistan</p></div>
+                    <ul><li>Multiple merit-based awards for 80%+ academic performance across secondary and undergraduate studies.</li></ul>
+                </article>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Hult Prize, competitor</h4><p class="when">2023</p></div>
+                    <ul><li>International social entrepreneurship competition: developed and pitched a scalable social impact startup concept.</li></ul>
+                </article>
+            </div>
+
+            <div>
+                <h3 class="sub sub-first">Leadership and service</h3>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Head, ASHRAE GIKI Student Chapter</h4><p class="when">Sep 2022 to May 2026</p></div>
+                    <p class="org">Previously Liaison Member, then Sub-Head</p>
+                    <ul><li>Advanced by seniority from Liaison Member to Sub-Head to Head in a student chapter of about 50 active members; organized ThermoCon, a 3-day engineering event with over 200 attendees.</li></ul>
+                </article>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Peer Mentor and Student Guide</h4><p class="when">Sep 2023 to May 2026</p></div>
+                    <p class="org">GIKI</p>
+                    <ul><li>Provided academic guidance to 20+ junior students on GIKI's GPA system, course strategy, and study resources over three years.</li></ul>
+                </article>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Team Member, Formula GIK Team Infinity</h4><p class="when">Oct 2022 to Feb 2025</p></div>
+                    <p class="org">IMechE Formula Student UK (Silverstone)</p>
+                    <ul><li>Responsible for battery selection for the electric vehicle, comparing options on torque, power, and cost and testing them in MATLAB and Simulink.</li></ul>
+                </article>
+                <article class="entry reveal">
+                    <div class="entry-head"><h4>Informal Tutor</h4><p class="when">Jan 2019 to Aug 2022</p></div>
+                    <p class="org">Volunteer</p>
+                    <ul><li>Tutored students from lower-income families free of charge at their homes, providing personal textbooks and donating textbooks annually to students who lacked access to learning resources.</li></ul>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills -->
+<section class="section" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+        <p class="label">05 / Skills</p>
+        <h2 id="skills-h">Technical skills</h2>
+        <div class="skills">
+            <div class="skill reveal"><h3>Languages</h3><ul class="tags"><li>Python (primary)</li><li>C++ (MPI, OpenMP, CUDA basics)</li><li>C</li><li>Java</li><li>JavaScript</li><li>SQL</li></ul></div>
+            <div class="skill reveal"><h3>ML and deep learning</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>CNNs</li><li>ResNet</li><li>Transformers</li><li>Transfer learning</li><li>LoRA and QLoRA</li><li>Model evaluation</li></ul><p class="note">Also studied: Vision Transformers, diffusion models, GANs, SFT, RLHF.</p></div>
+            <div class="skill reveal"><h3>NLP, speech and LLMs</h3><ul class="tags"><li>RAG</li><li>LangGraph</li><li>LangChain</li><li>ChromaDB</li><li>8-bit quantization</li><li>Text classification</li><li>Speech recognition (Whisper)</li><li>Machine translation</li><li>Text-to-speech</li><li>Deepgram (STT)</li><li>ElevenLabs (TTS)</li><li>Groq</li></ul></div>
+            <div class="skill reveal"><h3>Computer vision</h3><ul class="tags"><li>YOLO11</li><li>TrOCR</li><li>ResNet</li><li>Mediapipe</li><li>OpenCV</li></ul></div>
+            <div class="skill reveal"><h3>Backend, web and APIs</h3><ul class="tags"><li>FastAPI</li><li>Spring Boot</li><li>Django REST Framework</li><li>React</li><li>Next.js</li><li>Flutter</li><li>PostgreSQL</li></ul></div>
+            <div class="skill reveal"><h3>Data and deployment</h3><ul class="tags"><li>Kafka</li><li>Spark Structured Streaming</li><li>Docker Compose</li><li>Git</li><li>GitHub Actions</li><li>Linux</li><li>AWS (deployed XRCare relay for testing)</li></ul><p class="note">From DevOps coursework: AWS (EC2, RDS, S3), Terraform, Bash scripting, cron jobs.</p></div>
+            <div class="skill reveal"><h3>Spoken languages</h3><ul class="tags"><li>Pashto (native)</li><li>Urdu (fluent)</li><li>English</li></ul><p class="note">IELTS Academic 7.5 overall: Listening 8.5, Reading 7.0, Writing 7.0, Speaking 7.0.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+        <p class="label">06 / Contact</p>
+        <h2 id="contact-h">Get in touch</h2>
+        <p class="lede">For roles, research collaboration or graduate programs, email is the fastest way to reach me.</p>
+        <ul class="contact-list">
+            <li><a href="mailto:murtazamuhammad508@gmail.com"><span>Email</span>murtazamuhammad508@gmail.com</a></li>
+            <li><a href="https://linkedin.com/in/muhammad-murtaza-6444792a9" target="_blank" rel="noopener"><span>LinkedIn</span>muhammad-murtaza-6444792a9</a></li>
+            <li><a href="https://github.com/murtazakhan7" target="_blank" rel="noopener"><span>GitHub</span>github.com/murtazakhan7</a></li>
+            <li><a href="tel:+923190195270"><span>Phone</span>+92 319-0195270</a></li>
+        </ul>
+    </div>
+</section>
+
+</main>
+
 <footer class="footer">
-    <div class="container footer-inner">
-        <span class="footer-brand">Muhammad Murtaza</span>
-        <span class="footer-copy">Lahore, Pakistan · Built with vanilla HTML, CSS &amp; JS · 2026</span>
-        <a href="#home" class="footer-top">Back to top <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <div class="wrap footer-inner">
+        <span>Muhammad Murtaza</span>
+        <span>Pakistan. Built with plain HTML, CSS and JS.</span>
+        <a href="#top">Back to top</a>
     </div>
 </footer>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></symbol>
+</svg>
 </body>
 </html>

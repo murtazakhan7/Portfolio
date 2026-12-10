@@ -1,26 +1,25 @@
-This is a personal portfolio website developed to showcase my academic background, technical skills, and project experience. Built with HTML, CSS, and JavaScript, the site features a clean, responsive design and dynamic interface. It reflects my dedication to front-end development and web technologies.
+# Portfolio
 
-🔗 Live Website: https://murtazakhan7.github.io
-📧 Email: murtazamuhammad508@gmail.com
+Personal portfolio of Muhammad Murtaza, served by GitHub Pages at https://murtazakhan7.github.io/Portfolio/
 
-Key Features
-Responsive and mobile-friendly layout
+Plain HTML, CSS and JavaScript, with no framework and no build step. Dark theme, responsive, keyboard accessible, and it respects `prefers-reduced-motion`.
 
-Smooth navigation and scroll experience
+## Files
 
-Dynamic role display using JavaScript
+- `index.html`: all content
+- `style.css`: styles
+- `script.js`: mobile menu, active section link and scroll reveal
+- `CV_Peshawar.pdf`: CV linked from the site
+- `my.png`, `favicon.ico`: images
 
-Animated skill bars for visual representation of proficiency
+## Run locally
 
-Sections covering Education, Experience, Skills, and Contact Information
+```
+python -m http.server 8765
+```
 
-Integrated links to social profiles (LinkedIn, GitHub, etc.)
+Then open http://localhost:8765/
 
-Technologies Used
-HTML5 – Structure and semantic layout
+## Deploy
 
-CSS3 – Styling, layout design, responsiveness
-
-JavaScript (Vanilla) – Interactive elements and dynamic content
-
-GitHub Pages – Hosting and deployment
+Pushing to `main` publishes the site.
