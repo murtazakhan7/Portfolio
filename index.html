@@ -40,7 +40,7 @@
                 <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="./CV_Peshawar.pdf" class="btn btn-sm" target="_blank" rel="noopener">CV (PDF)</a></li>
+                <li><a href="./Muhammad_Murtaza_CV.pdf" class="btn btn-sm" target="_blank" rel="noopener">CV (PDF)</a></li>
             </ul>
         </nav>
     </div>
@@ -61,7 +61,7 @@
         </p>
         <div class="hero-actions reveal">
             <a href="#projects" class="btn btn-primary">View projects</a>
-            <a href="./CV_Peshawar.pdf" class="btn" target="_blank" rel="noopener">Download CV</a>
+            <a href="./Muhammad_Murtaza_CV.pdf" class="btn" target="_blank" rel="noopener">Download CV</a>
             <a href="https://github.com/murtazakhan7" class="btn" target="_blank" rel="noopener">GitHub</a>
             <a href="https://linkedin.com/in/muhammad-murtaza-6444792a9" class="btn" target="_blank" rel="noopener">LinkedIn</a>
         </div>
@@ -96,8 +96,8 @@
                 <div class="callout">
                     <h3>Research interests</h3>
                     <p>
-                        Uncertainty estimation for multilingual speech and multimodal pipelines, so a system can tell when its output
-                        is likely wrong; real-time AI on wearable devices such as smart glasses; and reliable machine learning for healthcare.
+                        Uncertainty estimation and calibration for speech, vision, and multimodal systems, so a system can tell when its output
+                        is likely to be wrong; reliable and trustworthy machine learning, with healthcare as a main application; and real-time AI on wearable devices.
                     </p>
                 </div>
             </div>
@@ -121,10 +121,11 @@
                     <p class="when"><span class="pill pill-live">Current</span> Dec 2026 to present<br>Lahore, Pakistan</p>
                 </div>
                 <ul>
-                    <li>Sole engineer on XRCare's translation feature: developing a real-time multilingual speech translation and live video streaming prototype for Ray-Ban Meta smart glasses; designed a privacy-oriented architecture with speech recognition on the phone and translation and speech synthesis in the viewer's browser, so the server only relays video and text.</li>
-                    <li>Built a Flutter Android app that streams glasses video (Meta Wearables Device Access Toolkit) and microphone audio (Bluetooth HFP) to a relay server, with on-device speech recognition, viewable live through a shareable web link and deployed on AWS for internal testing; received about 14 fps from the glasses with no dropped frames in a 60-second test.</li>
-                    <li>Built and benchmarked a server-side pipeline (voice activity detection, Whisper, Opus-MT, M2M100, neural text-to-speech) across five languages and 20 translation directions for accuracy, latency, and memory; it now serves as the fallback and reference implementation.</li>
-                    <li>Found that translation altered numbers in about one in six number-heavy test sentences; added number masking with automatic retry and fallback, cutting flagged cases from 34 to 13 per 200 sentences, and cut first-audio latency by 25 to 45% with clause-level speech synthesis.</li>
+                    <li>Sole engineer on XRCare's speech translation feature: designed and built a CPU-only pipeline from English to Japanese and Chinese, with Ray-Ban Meta glasses, on-device speech recognition on Android (Whisper), a relay server, and translation and speech synthesis in the viewer's browser. Delivered the first prototype in 5 days.</li>
+                    <li>Added a per-phrase quality score that dims doubtful captions (about 1 in 10). On chrF, a character-level translation metric, dimmed captions scored 25.4 against 36.1 for the rest in Japanese, and 16.3 against 30.9 in Chinese.</li>
+                    <li>Masked numbers during translation, raising sentences with correct numbers from 45 to 51 of 52 in Japanese and from 43 to 50 of 52 in Chinese.</li>
+                    <li>Replaced the browser translation engine after testing on 40 FLEURS sentences: chrF rose from 32.3 to 41.9 for Japanese and from 27.3 to 32.6 for Chinese, and Japanese translation ran 65 times faster (5.1 s to 78 ms per sentence).</li>
+                    <li>Quantized the embedding table of Whisper small to 8 bits, reducing model files from 375 to 256 MB with no measured loss of accuracy. Noise-aware voice detection and hallucination filtering cut phantom transcriptions from 13 to 1 in a synthetic noise-only test.</li>
                 </ul>
             </li>
 
@@ -183,9 +184,9 @@
                 </header>
                 <dl>
                     <div><dt>Problem</dt><dd>Handwritten prescriptions contribute to preventable medication errors in Pakistan's underserved healthcare system. HealthAtlas turns them into digital records for doctors and patients, with drug names patients can understand, drug interaction warnings, and analytics dashboards showing which diseases are rising and which medicines sell most.</dd></div>
-                    <div><dt>My role</dt><dd>Led a team of 4. Built the backend, the AI pipeline and the FastAPI microservices, added confidence-based human review (fields below 90% go to manual checking), and proposed the local dictionary that maps the drug names doctors write in Pakistan to standard names. Deployed on our own GPU server behind a reverse proxy and Cloudflare, with a Spring Boot backend, React web app and Flutter mobile app.</dd></div>
+                    <div><dt>My role</dt><dd>Led a team of 4. Built the backend, the AI pipeline and the FastAPI microservices, added human review for readings below 90% confidence, and proposed and built the local dictionary that maps the drug names doctors write in Pakistan to standard names. Deployed on our own GPU server behind a reverse proxy and Cloudflare, with a Spring Boot backend, React web app and Flutter mobile app.</dd></div>
                     <div><dt>Stack</dt><dd><ul class="tags"><li>YOLO11</li><li>TrOCR</li><li>Flan-T5 XL</li><li>RxNorm</li><li>FastAPI</li><li>Spring Boot</li><li>React</li><li>Flutter</li><li>PostgreSQL</li><li>Docker</li></ul></dd></div>
-                    <div><dt>Result</dt><dd>YOLO11 field detection reached 0.80 mAP50 on about 7,000 annotated images. A health technology entrepreneur expressed deployment interest.</dd></div>
+                    <div><dt>Result</dt><dd>YOLO11 field detection reached 0.80 mAP50 (dataset of about 7,000 annotated images, 16 classes). Handwriting recognition accuracy was not measured because there was no ground-truth text. A health technology entrepreneur expressed informal interest in the system.</dd></div>
                 </dl>
             </article>
 
@@ -210,7 +211,7 @@
             <article class="card reveal">
                 <header>
                     <div>
-                        <p class="kicker">RAG and transformers</p>
+                        <p class="kicker">Generative AI semester project, team</p>
                         <h3>Research Paper Assistant</h3>
                     </div>
                     <a class="icon-link" href="https://github.com/murtazakhan7/Research-Paper-Assistant" target="_blank" rel="noopener" aria-label="Research Paper Assistant on GitHub">
@@ -218,10 +219,10 @@
                     </a>
                 </header>
                 <dl>
-                    <div><dt>Problem</dt><dd>Finding and trusting answers across 117,000 ML-ArXiv papers.</dd></div>
-                    <div><dt>My role</dt><dd>Built semantic search and citation-grounded question answering with RAG (Qwen2.5-7B-Instruct, 800-character chunks with 150 overlap, ChromaDB, 8-bit quantization, MD5-based incremental indexing), with answers constrained to retrieved context to limit hallucinations. Also implemented encoder-only, decoder-only and encoder-decoder transformers.</dd></div>
-                    <div><dt>Stack</dt><dd><ul class="tags"><li>PyTorch</li><li>BERT</li><li>T5</li><li>Qwen2.5-7B-Instruct</li><li>ChromaDB</li><li>LangChain</li></ul></dd></div>
-                    <div><dt>Result</dt><dd>81.4% accuracy for the encoder-only abstract classifier.</dd></div>
+                    <div><dt>Problem</dt><dd>Answers about research papers are hard to trust without a source to check.</dd></div>
+                    <div><dt>My role</dt><dd>Built question answering that combines dense and keyword retrieval, re-ranks passages with a cross-encoder, and cites the source passage behind each answer. Wrote the decoder-only transformer from scratch in PyTorch, including masked multi-head attention. Teammates wrote the encoder-only and encoder-decoder models.</dd></div>
+                    <div><dt>Stack</dt><dd><ul class="tags"><li>PyTorch</li><li>FAISS</li><li>BM25</li><li>Sentence Transformers</li><li>Flan-T5</li></ul></dd></div>
+                    <div><dt>Result</dt><dd>Evaluated retrieval recall, citation accuracy, and faithfulness. The decoder-only model was trained on 10,000 arXiv abstracts.</dd></div>
                 </dl>
             </article>
 
@@ -237,9 +238,9 @@
                 </header>
                 <dl>
                     <div><dt>Problem</dt><dd>Helping sign language users communicate with people who do not know sign language.</dd></div>
-                    <div><dt>My role</dt><dd>Built the real-time translator: Mediapipe hand tracking feeding a fine-tuned ResNet classifier, trained with two-phase transfer learning, label smoothing, dropout and data augmentation. Deployed as a Streamlit app with live webcam inference and offline text-to-speech.</dd></div>
-                    <div><dt>Stack</dt><dd><ul class="tags"><li>TensorFlow</li><li>ResNet</li><li>Mediapipe</li><li>OpenCV</li><li>Streamlit</li></ul></dd></div>
-                    <div><dt>Result</dt><dd>97.8% accuracy across 36 gesture classes.</dd></div>
+                    <div><dt>My role</dt><dd>Built the live webcam system: MediaPipe detects and crops the hand, and a fine-tuned EfficientNetB3 classifies 36 signs (letters A to Z and digits 0 to 9). A sign is accepted only at 60% confidence or higher and when stable over 3 frames, then spoken by offline text-to-speech.</dd></div>
+                    <div><dt>Stack</dt><dd><ul class="tags"><li>TensorFlow</li><li>EfficientNetB3</li><li>MediaPipe</li><li>OpenCV</li><li>Streamlit</li></ul></dd></div>
+                    <div><dt>Result</dt><dd>Two-phase transfer learning raised validation accuracy from 80.9% to 97.8% (503 images).</dd></div>
                 </dl>
             </article>
 
@@ -257,20 +258,13 @@
                     <div><dt>Problem</dt><dd>Model selection is slow when candidate models are trained one after another.</dd></div>
                     <div><dt>My role</dt><dd>Part of a team of 3. Built a C++ pipeline that trains logistic regression, random forest and MLP models concurrently (one MPI rank per model, OpenMP threads within) and evaluates them in parallel on 24,000 loan-approval records.</dd></div>
                     <div><dt>Stack</dt><dd><ul class="tags"><li>C++</li><li>OpenMP</li><li>MPI</li></ul></dd></div>
-                    <div><dt>Result</dt><dd>Preprocessing took 0.48 s for 24,000 records on 2 threads. Load imbalance across models (MLP 38 s versus random forest 14 s) limited the speedup.</dd></div>
+                    <div><dt>Result</dt><dd>Preprocessing took 0.48 s for 24,000 records on 2 threads. Timing revealed load imbalance between models (MLP 38 s, random forest 14 s).</dd></div>
                 </dl>
             </article>
         </div>
 
         <h3 class="sub">More projects</h3>
         <ul class="more">
-            <li class="reveal">
-                <a href="https://github.com/murtazakhan7/EmotiBot-A-Multimodal-Emotion-Aware-Chatbot" target="_blank" rel="noopener">
-                    <strong>EmotiBot</strong>
-                    <span>Multimodal emotion-aware chatbot. Flan-T5 fine-tuned with LoRA for empathetic replies, a Vision Transformer for facial emotion, and confidence estimation that flags mismatches between modalities.</span>
-                    <em>PyTorch, LoRA, Vision Transformer, Gradio</em>
-                </a>
-            </li>
             <li class="reveal">
                 <a href="https://github.com/murtazakhan7/Face-Detection-Anonymizer" target="_blank" rel="noopener">
                     <strong>Face Detection Anonymizer</strong>
@@ -342,8 +336,9 @@
                     <ul>
                         <li>CGPA 3.54/4.0 (87.72% per official GIKI grading equivalence); graduated with Academic Distinction.</li>
                         <li>Ranked 7th of 41 in the CS department and 49th of 426 in the graduating batch; Dean's Honor Roll (5 semesters).</li>
+                        <li>Ranked 1st in Electrical Engineering (Power) in the first year; transferred to computer science from the third semester.</li>
                         <li>Mathematics: Probability and Statistics, Calculus I and II, Linear Algebra II, Differential Equations and Linear Algebra, Numerical Analysis and Computational Methods.</li>
-                        <li>AI and computing: Artificial Intelligence, Generative AI with Large Language Models, Information Retrieval, Data Engineering, Design and Analysis of Algorithms, Parallel and Distributed Computing; independent study in deep learning.</li>
+                        <li>AI and computing: Artificial Intelligence, Generative AI with Large Language Models, Information Retrieval, Data Engineering, Design and Analysis of Algorithms, Parallel and Distributed Computing; independent study in deep learning: recurrent networks (LSTM, GRU), attention mechanisms, and the transformer architecture.</li>
                     </ul>
                 </article>
 
@@ -356,7 +351,7 @@
                     <div class="entry-head"><h4>Erasmus+ CATCH_VR Summer School</h4><p class="when">Aug 2026</p></div>
                     <p class="org">Erasmus+ co-funded programme, hosted at GIKI, Swabi</p>
                     <ul>
-                        <li>Selected as a fully funded participant in an EU-backed summer school on IoT, Digital Twins, and AR/VR, with international faculty and participants from European and Asian institutions.</li>
+                        <li>Selected as a fully funded participant in an EU co-funded summer school on IoT, digital twins, and AR/VR.</li>
                         <li>Built an AR chemical-lab safety prototype: AR glasses detect a chemical the user is about to handle and display its precautions, replacing a read-through of the full precautionary handbook.</li>
                     </ul>
                 </article>
@@ -403,12 +398,12 @@
         <p class="label">05 / Skills</p>
         <h2 id="skills-h">Technical skills</h2>
         <div class="skills">
-            <div class="skill reveal"><h3>Languages</h3><ul class="tags"><li>Python (primary)</li><li>C++ (MPI, OpenMP, CUDA basics)</li><li>C</li><li>Java</li><li>JavaScript</li><li>SQL</li></ul></div>
-            <div class="skill reveal"><h3>ML and deep learning</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>CNNs</li><li>ResNet</li><li>Transformers</li><li>Transfer learning</li><li>LoRA and QLoRA</li><li>Model evaluation</li></ul><p class="note">Also studied: Vision Transformers, diffusion models, GANs, SFT, RLHF.</p></div>
-            <div class="skill reveal"><h3>NLP, speech and LLMs</h3><ul class="tags"><li>RAG</li><li>LangGraph</li><li>LangChain</li><li>ChromaDB</li><li>8-bit quantization</li><li>Text classification</li><li>Speech recognition (Whisper)</li><li>Machine translation</li><li>Text-to-speech</li><li>Deepgram (STT)</li><li>ElevenLabs (TTS)</li><li>Groq</li></ul></div>
-            <div class="skill reveal"><h3>Computer vision</h3><ul class="tags"><li>YOLO11</li><li>TrOCR</li><li>ResNet</li><li>Mediapipe</li><li>OpenCV</li></ul></div>
+            <div class="skill reveal"><h3>Languages</h3><ul class="tags"><li>Python (primary)</li><li>C++ (MPI, OpenMP, CUDA basics)</li><li>C</li><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li></ul></div>
+            <div class="skill reveal"><h3>ML and deep learning</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>CNNs</li><li>EfficientNet</li><li>Transformers</li><li>Transfer learning</li><li>Model evaluation</li></ul><p class="note">Also studied: Vision Transformers, diffusion models, GANs, LoRA and QLoRA, SFT, RLHF.</p></div>
+            <div class="skill reveal"><h3>NLP, speech and LLMs</h3><ul class="tags"><li>RAG</li><li>LangGraph</li><li>LangChain</li><li>FAISS and BM25</li><li>8-bit quantization</li><li>Text classification</li><li>Speech recognition (Whisper)</li><li>Machine translation</li><li>Text-to-speech</li><li>Deepgram (STT)</li><li>ElevenLabs (TTS)</li><li>Groq</li><li>WER and chrF evaluation</li></ul></div>
+            <div class="skill reveal"><h3>Computer vision</h3><ul class="tags"><li>YOLO11</li><li>TrOCR</li><li>EfficientNet</li><li>MediaPipe</li><li>OpenCV</li></ul></div>
             <div class="skill reveal"><h3>Backend, web and APIs</h3><ul class="tags"><li>FastAPI</li><li>Spring Boot</li><li>Django REST Framework</li><li>React</li><li>Next.js</li><li>Flutter</li><li>PostgreSQL</li></ul></div>
-            <div class="skill reveal"><h3>Data and deployment</h3><ul class="tags"><li>Kafka</li><li>Spark Structured Streaming</li><li>Docker Compose</li><li>Git</li><li>GitHub Actions</li><li>Linux</li><li>AWS (deployed XRCare relay for testing)</li></ul><p class="note">From DevOps coursework: AWS (EC2, RDS, S3), Terraform, Bash scripting, cron jobs.</p></div>
+            <div class="skill reveal"><h3>Data and deployment</h3><ul class="tags"><li>Kafka</li><li>Spark Structured Streaming</li><li>Docker Compose</li><li>Git</li><li>GitHub Actions</li><li>Linux</li><li>Android NDK</li><li>WebAssembly</li></ul><p class="note">From DevOps coursework: AWS (EC2, RDS, S3), Terraform, Bash scripting, cron jobs.</p></div>
             <div class="skill reveal"><h3>Spoken languages</h3><ul class="tags"><li>Pashto (native)</li><li>Urdu (fluent)</li><li>English</li></ul><p class="note">IELTS Academic 7.5 overall: Listening 8.5, Reading 7.0, Writing 7.0, Speaking 7.0.</p></div>
         </div>
     </div>
@@ -419,12 +414,10 @@
     <div class="wrap">
         <p class="label">06 / Contact</p>
         <h2 id="contact-h">Get in touch</h2>
-        <p class="lede">For roles, research collaboration or graduate programs, email is the fastest way to reach me.</p>
+        <p class="lede">For roles, research collaboration or graduate programs, please message me on LinkedIn.</p>
         <ul class="contact-list">
-            <li><a href="mailto:murtazamuhammad508@gmail.com"><span>Email</span>murtazamuhammad508@gmail.com</a></li>
             <li><a href="https://linkedin.com/in/muhammad-murtaza-6444792a9" target="_blank" rel="noopener"><span>LinkedIn</span>muhammad-murtaza-6444792a9</a></li>
             <li><a href="https://github.com/murtazakhan7" target="_blank" rel="noopener"><span>GitHub</span>github.com/murtazakhan7</a></li>
-            <li><a href="tel:+923190195270"><span>Phone</span>+92 319-0195270</a></li>
         </ul>
     </div>
 </section>

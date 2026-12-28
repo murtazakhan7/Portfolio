@@ -9,7 +9,7 @@ Plain HTML, CSS and JavaScript, with no framework and no build step. Dark theme,
 - `index.html`: all content
 - `style.css`: styles
 - `script.js`: mobile menu, active section link and scroll reveal
-- `CV_Peshawar.pdf`: CV linked from the site
+- `Muhammad_Murtaza_CV.pdf`: CV linked from the site
 - `my.png`, `favicon.ico`: images
 
 ## Run locally
