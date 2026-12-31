@@ -86,8 +86,8 @@
             <div class="about-text">
                 <p>
                     I am a Computer Science graduate of GIKI (class of 2026, Academic Distinction) working at the point where
-                    applied machine learning meets backend and mobile engineering. At Crowdception I am the sole engineer on the
-                    translation feature of XRCare, a smart-glasses platform for nurse training and clinical support.
+                    applied machine learning meets backend and mobile engineering. At Crowdception I am the sole engineer on a
+                    live speech translation app for smart glasses, and I also work on XRCare, a smart-glasses platform for nurse training.
                 </p>
                 <p>
                     My final year project, HealthAtlas, digitizes handwritten prescriptions with a multi-stage vision and language
@@ -96,7 +96,7 @@
                 <div class="callout">
                     <h3>Research interests</h3>
                     <p>
-                        Uncertainty estimation and calibration for speech, vision, and multimodal systems, so a system can tell when its output
+                        Uncertainty quantification and calibration for speech, vision, and multimodal systems, so a system can tell when its output
                         is likely to be wrong; reliable and trustworthy machine learning, with healthcare as a main application; and real-time AI on wearable devices.
                     </p>
                 </div>
@@ -116,16 +116,16 @@
                 <div class="job-head">
                     <div>
                         <h3>Associate Software Engineer</h3>
-                        <p class="org">Crowdception Inc. <span>Product: XRCare, smart-glasses platform for nurse training and clinical support</span></p>
+                        <p class="org">Crowdception Inc. <span>Smart-glasses AI: live speech translation, and XRCare for nurse training</span></p>
                     </div>
                     <p class="when"><span class="pill pill-live">Current</span> Dec 2026 to present<br>Lahore, Pakistan</p>
                 </div>
                 <ul>
-                    <li>Sole engineer on XRCare's speech translation feature: designed and built a CPU-only pipeline from English to Japanese and Chinese, with Ray-Ban Meta glasses, on-device speech recognition on Android (Whisper), a relay server, and translation and speech synthesis in the viewer's browser. Delivered the first prototype in 5 days.</li>
-                    <li>Added a per-phrase quality score that dims doubtful captions (about 1 in 10). On chrF, a character-level translation metric, dimmed captions scored 25.4 against 36.1 for the rest in Japanese, and 16.3 against 30.9 in Chinese.</li>
+                    <li>Speech translation for smart glasses (sole engineer): designed and built a CPU-only pipeline from English to Japanese and Chinese, with Ray-Ban Meta glasses, on-device speech recognition on Android (Whisper), a relay server, and translation and speech synthesis in the viewer's browser. Built the first prototype in 5 days.</li>
+                    <li>Used the translation engine's quality score to dim doubtful captions, then tested it: misleading translations scored lower in Japanese (AUROC 0.77) but not in Chinese (0.41; 54 sentences, AI judges), and the score is not calibrated.</li>
                     <li>Masked numbers during translation, raising sentences with correct numbers from 45 to 51 of 52 in Japanese and from 43 to 50 of 52 in Chinese.</li>
-                    <li>Replaced the browser translation engine after testing on 40 FLEURS sentences: chrF rose from 32.3 to 41.9 for Japanese and from 27.3 to 32.6 for Chinese, and Japanese translation ran 65 times faster (5.1 s to 78 ms per sentence).</li>
-                    <li>Quantized the embedding table of Whisper small to 8 bits, reducing model files from 375 to 256 MB with no measured loss of accuracy. Noise-aware voice detection and hallucination filtering cut phantom transcriptions from 13 to 1 in a synthetic noise-only test.</li>
+                    <li>Replaced the browser translation engine after testing on 40 FLEURS sentences: chrF, a character-level translation metric, rose from 32.3 to 41.9 for Japanese and from 27.3 to 32.6 for Chinese, and Japanese translation ran 65 times faster (5.1 s to 78 ms per sentence).</li>
+                    <li>Quantized the embedding table of Whisper small to 8 bits, reducing model files from 375 to 256 MB with no rise in word error rate (laptop test). Noise-aware voice detection and hallucination filtering cut phantom transcriptions from 13 to 1 in a synthetic noise-only test.</li>
                 </ul>
             </li>
 
@@ -149,15 +149,15 @@
                 <div class="job-head">
                     <div>
                         <h3>Software Engineering Intern</h3>
-                        <p class="org">Techlogix <span>Client: Securities and Exchange Commission of Pakistan (SECP)</span></p>
+                        <p class="org">Techlogix <span>Client: Pakistan's corporate and securities regulator (SECP)</span></p>
                     </div>
                     <p class="when">Jul 2025 to Sep 2025<br>Islamabad, Pakistan</p>
                 </div>
                 <ul>
-                    <li>Contributed to LEAP, a Spring Boot system digitizing SECP's regulatory compliance and approval workflows, in a client-facing Agile team.</li>
-                    <li>Gathered requirements onsite with SECP stakeholders, modeled business processes in BPMN, wrote SRS and BPR documentation, and supported user acceptance testing.</li>
-                    <li>Mentored SECP interns.</li>
-                    <li>Identified a gap in how consumers navigate SECP policies and proposed an AI chatbot using retrieval-augmented generation over policy documents.</li>
+                    <li>Designed business process workflows in BPMN (Activiti, Camunda Modeler) for a platform that digitizes the regulator's compliance and approval processes.</li>
+                    <li>Worked on-site with the regulator's staff to gather requirements, contribute to software requirements specifications, and support user acceptance testing.</li>
+                    <li>Mentored the regulator's interns.</li>
+                    <li>Proposed a chatbot based on retrieval-augmented generation (RAG) to help the public find answers in the regulator's policies.</li>
                 </ul>
             </li>
         </ol>
@@ -184,7 +184,7 @@
                 </header>
                 <dl>
                     <div><dt>Problem</dt><dd>Illegible handwriting and manual transcription of prescriptions cause errors that put patients at risk in Pakistan. HealthAtlas turns handwritten prescriptions into structured digital records, with drug names patients can understand and drug interaction warnings.</dd></div>
-                    <div><dt>My role</dt><dd>Led a team of 4. Built the backend, the AI pipeline and the FastAPI microservices. Proposed and built a dictionary of over 200 entries that maps the drug names doctors write in Pakistan to standard names. Low-confidence readings are flagged for human review. Built the analytics service for analysts, which reports de-identified prescription trends, the most prescribed medicines, and the most common diagnoses. The platform has four user roles (patient, doctor, analyst, and administrator) and runs on our own GPU server behind an Nginx reverse proxy and Cloudflare, with a Spring Boot backend, a React web app, and a Flutter mobile app.</dd></div>
+                    <div><dt>My role</dt><dd>Led a team of 4. Built the backend, the AI pipeline and the FastAPI microservices. Replaced Flan-T5 for drug names, since it changed whole names instead of correcting one or two characters, with a dictionary of over 200 local names that I proposed and built. Low-confidence readings are flagged for human review. Built the analytics service for analysts, which reports de-identified prescription trends, the most prescribed medicines, and the most common diagnoses. The platform has four user roles (patient, doctor, analyst, and administrator) and runs on our own GPU server behind an Nginx reverse proxy and Cloudflare, with a Spring Boot backend, a React web app, and a Flutter mobile app.</dd></div>
                     <div><dt>Stack</dt><dd><ul class="tags"><li>YOLO11</li><li>TrOCR</li><li>Flan-T5 XL</li><li>RxNorm</li><li>FastAPI</li><li>Spring Boot</li><li>React</li><li>Flutter</li><li>PostgreSQL</li><li>DrugBank</li></ul></dd></div>
                     <div><dt>Result</dt><dd>YOLO11 field detection reached 0.79 mAP50 (dataset of about 7,000 annotated images, 16 classes). A prescription is processed in about 15 to 25 seconds on a GPU. Handwriting recognition accuracy was not measured because there was no ground-truth text. A health technology entrepreneur expressed informal interest in the system.</dd></div>
                 </dl>
@@ -193,7 +193,7 @@
             <article class="card reveal">
                 <header>
                     <div>
-                        <p class="kicker">Alibaba Cloud AI Hackathon Pakistan 2026</p>
+                        <p class="kicker">Solo project, Alibaba Cloud AI Hackathon Pakistan 2026</p>
                         <h3>TalimBot: voice-first interview coach</h3>
                     </div>
                     <a class="icon-link" href="https://github.com/murtazakhan7/TalimBot" target="_blank" rel="noopener" aria-label="TalimBot on GitHub">
@@ -202,9 +202,9 @@
                 </header>
                 <dl>
                     <div><dt>Problem</dt><dd>Candidates in Pakistan's job market need interview practice tailored to a specific job description and their CV, with feedback they can act on.</dd></div>
-                    <div><dt>My role</dt><dd>Designed the interview engine as a LangGraph state machine with five nodes (domain extraction, question generation, answer recording, coverage tracking, and evaluation), so that each skill domain extracted from the job description is assessed. Integrated Deepgram speech recognition, GPT-oss-120b for question generation and scoring, and ElevenLabs speech synthesis through an asynchronous FastAPI backend with PostgreSQL storage and JWT authentication. Candidates can retake the interview to see where they improved.</dd></div>
+                    <div><dt>My role</dt><dd>Designed the interview engine as a LangGraph state machine with five nodes (domain extraction, question generation, answer recording, coverage tracking, and evaluation), so that every interview covers two skill domains drawn from the job description. Integrated Deepgram speech recognition, GPT-oss-120b for question generation and scoring, and ElevenLabs speech synthesis through an asynchronous FastAPI backend with PostgreSQL storage and JWT authentication. Candidates can retake the interview to see where they improved.</dd></div>
                     <div><dt>Stack</dt><dd><ul class="tags"><li>LangGraph</li><li>GPT-oss-120b (Groq)</li><li>Deepgram Nova-3</li><li>ElevenLabs</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li></ul></dd></div>
-                    <div><dt>Result</dt><dd>Shortlisted among about 3,000 projects from over 16,000 applications, then one of about 1,100 teams invited to present on-site.</dd></div>
+                    <div><dt>Result</dt><dd>Shortlisted among about 3,000 projects from over 16,000 applications, then one of about 1,100 projects invited to present on-site.</dd></div>
                 </dl>
             </article>
 
@@ -237,10 +237,10 @@
                     </a>
                 </header>
                 <dl>
-                    <div><dt>Problem</dt><dd>Helping sign language users communicate with people who do not know sign language.</dd></div>
-                    <div><dt>My role</dt><dd>Built the live webcam system: MediaPipe detects and crops the hand, and a fine-tuned EfficientNetB3 classifies 36 signs (letters A to Z and digits 0 to 9). A sign is accepted only at 60% confidence or higher and when stable over 3 frames, then spoken by offline text-to-speech.</dd></div>
+                    <div><dt>Problem</dt><dd>A conversation between a sign language user and someone who does not know sign language usually needs an interpreter.</dd></div>
+                    <div><dt>My role</dt><dd>Built the live webcam system: MediaPipe detects and crops the hand, and a fine-tuned EfficientNetB3 classifies 36 signs (American Sign Language letters A to Z and digits 0 to 9). To keep the output stable, the system speaks a sign, with offline text-to-speech, only when its confidence is at least 60% for 3 consecutive frames.</dd></div>
                     <div><dt>Stack</dt><dd><ul class="tags"><li>TensorFlow</li><li>EfficientNetB3</li><li>MediaPipe</li><li>OpenCV</li><li>Streamlit</li></ul></dd></div>
-                    <div><dt>Result</dt><dd>Two-phase transfer learning raised validation accuracy from 80.9% to 97.8% (503 images).</dd></div>
+                    <div><dt>Result</dt><dd>Two-phase transfer learning raised validation accuracy from 80.9% to 97.8% (2,515 images, 20% held out).</dd></div>
                 </dl>
             </article>
 
@@ -336,7 +336,7 @@
                     <ul>
                         <li>CGPA 3.54/4.0 (87.72% per official GIKI grading equivalence); graduated with Academic Distinction.</li>
                         <li>Ranked 7th of 41 in the CS department and 49th of 426 in the graduating batch; Dean's Honor Roll (5 semesters).</li>
-                        <li>Ranked 1st in Electrical Engineering (Power) in the first year; transferred to computer science from the third semester.</li>
+                        <li>Ranked 1st in Electrical Engineering (Power) in the first year; transferred to Computer Science in the third semester.</li>
                         <li>Mathematics: Probability and Statistics, Calculus I and II, Linear Algebra II, Differential Equations and Linear Algebra, Numerical Analysis and Computational Methods.</li>
                         <li>AI and computing: Artificial Intelligence, Generative AI with Large Language Models, Information Retrieval, Data Engineering, Design and Analysis of Algorithms, Parallel and Distributed Computing; independent study in deep learning: recurrent networks (LSTM, GRU), attention mechanisms, and the transformer architecture.</li>
                     </ul>
@@ -345,7 +345,7 @@
                 <h3 class="sub">Honors, awards and training</h3>
                 <article class="entry reveal">
                     <div class="entry-head"><h4>Alibaba Cloud AI Hackathon Pakistan 2026</h4><p class="when">2026</p></div>
-                    <ul><li>TalimBot shortlisted among about 3,000 projects from over 16,000 applications, then one of about 1,100 teams invited to present on-site.</li></ul>
+                    <ul><li>TalimBot shortlisted among about 3,000 projects from over 16,000 applications, then one of about 1,100 projects invited to present on-site.</li></ul>
                 </article>
                 <article class="entry reveal">
                     <div class="entry-head"><h4>Erasmus+ CATCH_VR Summer School</h4><p class="when">Aug 2026</p></div>
